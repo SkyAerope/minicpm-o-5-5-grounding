@@ -1,0 +1,11 @@
+.venv/
+work/
+__pycache__/
+*.pyc
+.ruff_cache/
+.env*
+.modal*
+outputs/*.html
+outputs/audio/
+outputs/cases/
+outputs/screens/
